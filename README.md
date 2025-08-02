@@ -11,6 +11,13 @@
 - SQLite
 
 ### Proxy AI Uses:
-- In Meals Database Class, after write the abstract class and extends RoomDatabase, it was suggested writting abstract function for Dao and the companion object.
-- It was suggested writting the line "viewBinding.lifecycleOwner = viewLifecycleOwner" in fragment to make update to UI automatically by LiveData when any change occurs.
+- In Meal Database Class, in initDB function, it was suggested writting the return of function.
+- It was suggested the return for toMap in Meal class.
 - Also, It was suggested some of UI updates to make it more suitable.
+
+
+
+
+
+https://github.com/user-attachments/assets/3fae1d29-924e-4a9a-a610-78ed2700ae4a
+
