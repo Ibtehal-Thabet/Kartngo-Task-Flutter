@@ -1,16 +1,16 @@
-# kartngo_task
+# Kartngo Task
 
-A new Flutter project.
+## App Explaination:
+- The app is a sample screen from an online order application shows a list of simple of local products save it by SQLite as a products offered through it and when you try to purchase.
+- It shows you the quantity of each product under it, and it also displays a Snackbar that informs you of the total prices of the products that have been added to the purchase.
+- When you want to close the application, you can do so through the back button located in the Toolbar at the top left of the screen.
 
-## Getting Started
+# Technologies Used:
+- Dart
+- Provider
+- SQLite
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Proxy AI Uses:
+- In Meals Database Class, after write the abstract class and extends RoomDatabase, it was suggested writting abstract function for Dao and the companion object.
+- It was suggested writting the line "viewBinding.lifecycleOwner = viewLifecycleOwner" in fragment to make update to UI automatically by LiveData when any change occurs.
+- Also, It was suggested some of UI updates to make it more suitable.
